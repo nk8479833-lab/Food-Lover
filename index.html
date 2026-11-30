@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>Food Lover Restaurant</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                Food<span>Lover.</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Our Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#menu" class="nav-btn">Order Now</a>
+
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="tag">WELCOME TO FOOD LOVER</span>
+
+            <h1>
+                Taste The
+                <span>Magic</span>
+                Of Food
+            </h1>
+
+            <p>
+                Discover delicious meals made with love.
+                Fresh ingredients, amazing taste and
+                unforgettable moments.
+            </p>
+
+            <a href="#menu" class="main-btn">
+                Explore Menu →
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=900" alt="Delicious burger">
+
+            <div class="image-label">
+                <span>FOOD LOVER</span>
+                <h3>Made With Love ❤️</h3>
+            </div>
+
+        </div>
+
+        <div class="hero-decoration">FOOD</div>
+
+    </section>
+
+
+
+    <section class="offers">
+
+        <div class="section-heading">
+            <span>DISCOVER</span>
+            <h2>Special Highlights</h2>
+        </div>
+
+        <div class="slider">
+
+            <button id="prevBtn" class="slider-btn">❮</button>
+
+            <div class="slider-content" id="sliderContent">
+                <span>01 / SPECIAL</span>
+                <h3>Delicious Burger</h3>
+                <p>Enjoy a wonderful food experience.</p>
+            </div>
+
+            <button id="nextBtn" class="slider-btn">❯</button>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="about" id="about">
+
+        <div class="about-image">
+
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=900" alt="Restaurant interior">
+
+        </div>
+
+        <div class="about-content">
+
+            <span class="tag">OUR STORY</span>
+
+            <h2>More Than Just Food</h2>
+
+            <p>
+                Food Lover is a place where great taste
+                meets beautiful moments. We believe that
+                food brings people together and makes
+                every moment special.
+            </p>
+
+            <p>
+                Our goal is to make every visit a
+                memorable experience.
+            </p>
+
+            <a href="#contact" class="main-btn">
+                Contact Us →
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="menu" id="menu">
+
+        <div class="section-heading">
+
+            <span>OUR SPECIALTIES</span>
+
+            <h2>Explore Our Menu</h2>
+
+            <p>Choose your favorite delicious meal.</p>
+
+        </div>
+
+        <div class="menu-container" id="menuContainer">
+
+
+
+        </div>
+
+    </section>
+
+
+
+    <section class="gallery" id="gallery">
+
+        <div class="section-heading">
+
+            <span>OUR MOMENTS</span>
+
+            <h2>Food Gallery</h2>
+
+        </div>
+
+        <div class="gallery-container">
+
+            <div class="gallery-card">
+
+                <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=700" alt="Burger">
+
+                <div class="gallery-overlay">
+                    <h3>Fresh Burger</h3>
+                </div>
+
+            </div>
+
+
+            <div class="gallery-card">
+
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700" alt="Pizza">
+
+                <div class="gallery-overlay">
+                    <h3>Italian Pizza</h3>
+                </div>
+
+            </div>
+
+
+            <div class="gallery-card">
+
+                <img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?w=700" alt="Fresh drink">
+
+                <div class="gallery-overlay">
+                    <h3>Fresh Drinks</h3>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="contact" id="contact">
+
+        <div class="section-heading">
+
+            <span>GET IN TOUCH</span>
+
+            <h2>Contact Us</h2>
+
+            <p>We would love to hear from you.</p>
+
+        </div>
+
+        <form id="contactForm">
+
+            <input type="text" id="name" placeholder="Your Name">
+
+            <input type="email" id="email" placeholder="Your Email">
+
+            <textarea id="message" placeholder="Write your message..." rows="5"></textarea>
+
+            <button type="submit" class="main-btn">
+                Send Message →
+            </button>
+
+            <p id="formFeedback"></p>
+
+        </form>
+
+    </section>
+
+
+
+    <footer>
+
+        <a href="#home" class="logo">
+            Food<span>Lover.</span>
+        </a>
+
+        <p>
+            Delicious food, beautiful moments.
+        </p>
+
+        <div class="footer-links">
+
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#contact">Contact</a>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 Food Lover Restaurant.
+            Student Project.
+        </p>
+
+    </footer>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
